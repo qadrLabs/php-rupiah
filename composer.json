@@ -1,0 +1,46 @@
+{
+    "name": "qadrlabs/php-rupiah",
+    "description": "A lightweight PHP library to format and parse Indonesian Rupiah (IDR) currency values.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "rupiah",
+        "idr",
+        "currency",
+        "formatter",
+        "indonesia",
+        "php"
+    ],
+    "homepage": "https://qadrlabs.com",
+    "authors": [
+        {
+            "name": "Qadr Labs",
+            "email": "hello@qadrlabs.com",
+            "homepage": "https://qadrlabs.com"
+        }
+    ],
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "pestphp/pest": "^3.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "QadrLabs\\Rupiah\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "QadrLabs\\Rupiah\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "./vendor/bin/pest"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
